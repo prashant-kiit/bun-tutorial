@@ -61,7 +61,7 @@ const Index = () => {
           <div className="space-y-6">
             <SummaryCards cards={summaryCards} />
 
-            <div className="grid grid-cols-1 xl:grid-cols-[1fr_340px] gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-[1fr_340px] gap-6">
               <AlertsBarChart data={unitAlerts} />
               <AlertsPieChart data={alertDistribution} />
             </div>
