@@ -19,6 +19,17 @@ export default {
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        navbar: {
+          DEFAULT: "hsl(var(--navbar))",
+          foreground: "hsl(var(--navbar-foreground))",
+        },
+        chart: {
+          "in-process": "hsl(var(--chart-in-process))",
+          "unacknowledged": "hsl(var(--chart-unacknowledged))",
+          "on-watch": "hsl(var(--chart-on-watch))",
+          "open": "hsl(var(--chart-open))",
+          "acknowledged": "hsl(var(--chart-acknowledged))",
+        },
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
