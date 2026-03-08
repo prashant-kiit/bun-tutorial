@@ -58,7 +58,7 @@ const Index = () => {
           />
 
           {/* Right Content */}
-          <div className="space-y-6">
+          <div className="bg-card rounded-xl border border-border p-5 space-y-6 shadow-sm">
             <SummaryCards cards={summaryCards} />
 
             <div className="grid grid-cols-1 md:grid-cols-[1fr_340px] gap-6">
